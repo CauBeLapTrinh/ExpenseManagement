@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "JetBrains.kotlin-server",
+    "vscjava.vscode-java-pack",
+    "vscjava.vscode-gradle",
+    "levkosyk.vscode-android-tools"
+  ]
+}

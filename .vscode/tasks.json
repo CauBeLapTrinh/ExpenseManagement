@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Android: assembleDebug",
+      "type": "shell",
+      "command": ".\\gradlew.bat",
+      "args": [":app:assembleDebug"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: installDebug",
+      "type": "shell",
+      "command": ".\\gradlew.bat",
+      "args": [":app:installDebug"],
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: connected devices",
+      "type": "shell",
+      "command": "adb",
+      "args": ["devices", "-l"],
+      "problemMatcher": []
+    }
+  ]
+}

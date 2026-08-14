@@ -1,0 +1,6 @@
+{
+  "name": "Quản Lý Chi Tiêu",
+  "description": "Ứng dụng quản lý thu chi cá nhân với biểu đồ thống kê trực quan theo tháng, danh mục chi tiết và kế hoạch ngân sách.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
